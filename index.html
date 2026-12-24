@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Golden Gateway provides structured US visa application and interview preparation assistance for travellers in India.">
+  <title>Golden Gateway | US Visa Guidance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Golden Gateway home">
+      <img src="assets/golden-gateway-logo.png" alt="Golden Gateway US Visa Expert">
+    </a>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#cities">Interview city</a>
+      <a href="#process">Process &amp; documents</a>
+      <a href="#document-checklist">Document checklist</a>
+      <a href="#services">Tools &amp; services</a>
+      <a href="#service-transparency">Service transparency</a>
+      <a href="#interview-preparation">Interview preparation</a>
+      <a href="#faq">FAQ</a>
+      <a href="#refund">Refund policy</a>
+      <a href="#payment">Payment structure</a>
+      <a href="#reviews">Reviews</a>
+      <a class="header-cta" href="https://wa.me/919782418689" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.87 3 3.04 8.82 3.04 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.21 29 29 23.18 29 16S23.21 3 16.04 3Zm0 23.75c-2.01 0-3.98-.54-5.69-1.56l-.41-.24-3.96 1.04 1.06-3.86-.27-.42A10.58 10.58 0 0 1 5.3 16c0-5.92 4.82-10.74 10.74-10.74S26.78 10.08 26.78 16 21.96 26.75 16.04 26.75Zm5.89-8.04c-.32-.16-1.9-.94-2.2-1.05-.29-.11-.51-.16-.72.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.61-1.91-1.8-2.23-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.62c-.21 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.69s1.16 3.12 1.32 3.34c.16.21 2.28 3.49 5.53 4.89.77.33 1.37.53 1.84.68.77.25 1.47.21 2.03.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-background" aria-hidden="true">
+        <img class="hero-slide active" src="assets/golden-gate.png" alt="">
+        <img class="hero-slide" src="assets/statue-liberty.png" alt="">
+        <img class="hero-slide" src="assets/grand-canyon.png" alt="">
+        <img class="hero-slide" src="assets/times-square.png" alt="">
+        <img class="hero-slide" src="assets/white-house.png" alt="">
+        <img class="hero-slide" src="assets/hollywood.png" alt="">
+        <img class="hero-slide" src="assets/arch.jpg" alt="">
+        <img class="hero-slide" src="assets/village.jpg" alt="">
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="hero-ribbon">
+          <span>Need an appointment soon?</span>
+          <span>Plan ahead for your US visa <b>FREE</b></span>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">US VISA GUIDANCE FOR INDIAN TRAVELLERS</p>
+          <h1>Prepare for your<br><em>US visa journey.</em></h1>
+          <p>Structured application assistance, document guidance and interview preparation from one dedicated team.</p>
+          <div class="hero-facts">
+            <div><strong>10</strong><span>years<br>validity*</span></div>
+            <div><strong>6</strong><span>months<br>stay*</span></div>
+            <div><strong>1</strong><span>guided<br>process</span></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="booking-card" aria-label="Visa guidance enquiry">
+        <div class="visa-tabs">
+          <button class="active" data-visa="tourist">Tourist B1/B2 visa</button>
+          <button data-visa="business">Business visa</button>
+        </div>
+        <div class="booking-body">
+          <p class="booking-price"><strong>Start with a consultation</strong><span>Clear next steps · no obligation</span></p>
+          <div class="booking-row">
+            <span class="row-icon">♟</span>
+            <div><small>How many travellers?</small><strong id="travellerCount">1 traveller</strong></div>
+            <div class="stepper">
+              <button id="travellerMinus" aria-label="Decrease travellers">−</button>
+              <button id="travellerPlus" aria-label="Increase travellers">+</button>
+            </div>
+          </div>
+          <div class="booking-row">
+            <span class="row-icon">⌖</span>
+            <div><small>Interview city</small><strong id="selectedCity">Any city</strong></div>
+            <select id="citySelect" aria-label="Select interview city">
+              <option>Any city</option>
+              <option>New Delhi</option>
+              <option>Mumbai</option>
+              <option>Chennai</option>
+              <option>Hyderabad</option>
+              <option>Kolkata</option>
+            </select>
+          </div>
+          <button class="primary-button" id="startApplication">Start your enquiry <span>→</span></button>
+          <p class="booking-note">No visa approval or appointment is guaranteed. Government fees and appointment availability are controlled by US authorities.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="reach-section" aria-label="Golden Gateway service reach">
+      <div>
+        <p>OUR SERVICE REACH</p>
+        <h2>Supporting US visa applicants across India and globally</h2>
+      </div>
+      <div class="reach-items">
+        <span><b>Pan India</b>Remote guidance for applicants in every Indian state</span>
+        <span><b>Global support</b>Online consultation for applicants worldwide</span>
+      </div>
+    </section>
+
+    <section class="city-section" id="cities">
+      <div class="section-title">
+        <p>INTERVIEW CITY</p>
+        <h2>Choose your interview city</h2>
+        <span>Availability changes. Confirm the correct location and current appointment instructions through the official US visa scheduling service.</span>
+      </div>
+      <div class="city-layout">
+        <div class="city-list">
+          <button class="city-option active" data-city="Any city"><span>✓</span><b>Any city</b><small>First open slot</small></button>
+          <button class="city-option" data-city="Mumbai"><span></span><b>Mumbai</b><small>US Consulate</small></button>
+          <button class="city-option" data-city="New Delhi"><span></span><b>New Delhi</b><small>US Embassy</small></button>
+          <button class="city-option" data-city="Chennai"><span></span><b>Chennai</b><small>US Consulate</small></button>
+          <button class="city-option" data-city="Hyderabad"><span></span><b>Hyderabad</b><small>US Consulate</small></button>
+          <button class="city-option" data-city="Kolkata"><span></span><b>Kolkata</b><small>US Consulate</small></button>
+        </div>
+        <div class="city-photo">
+          <img src="assets/statue-liberty.png" alt="Statue of Liberty in New York">
+          <div class="photo-caption"><b>Plan with clarity</b><span>Your city choice is for planning only.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="section-title">
+        <p>PROCESS &amp; DOCUMENTS</p>
+        <h2>A guided process, at every step</h2>
+      </div>
+      <div class="process-grid">
+        <article>
+          <span>01</span><div><b>Profile review</b><p>Share your travel purpose and applicant details for a clear initial review.</p></div>
+        </article>
+        <article>
+          <span>02</span><div><b>Document checklist</b><p>Understand which documents may be relevant to your circumstances.</p></div>
+        </article>
+        <article>
+          <span>03</span><div><b>DS-160 assistance</b><p>Get help understanding the form. You remain responsible for every answer.</p></div>
+        </article>
+        <article>
+          <span>04</span><div><b>Appointment guidance</b><p>Navigate the official scheduling process and prepare for the next step.</p></div>
+        </article>
+        <article>
+          <span>05</span><div><b>Interview preparation</b><p>Practise clear, truthful answers based on your own circumstances.</p></div>
+        </article>
+        <article>
+          <span>06</span><div><b>Final readiness</b><p>Review your documents and checklist before your appointment.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="section-title">
+        <p>TOOLS &amp; SERVICES</p>
+        <h2>Everything you need, in one place</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="mini-ui"><span>Appointment check</span><b>Open slots</b><i>● ● ●</i></div>
+          <h3>Appointment guidance</h3>
+          <p>Understand the official booking process and plan your next action.</p>
+          <strong>Guided support</strong>
+        </article>
+        <article class="service-card">
+          <div class="mini-ui form-ui"><span>DS-160</span><b>Form preparation</b><i>✓ ✓ ✓</i></div>
+          <h3>DS-160 expert guidance</h3>
+          <p>Review the form structure and avoid common errors before submission.</p>
+          <strong>Step-by-step</strong>
+        </article>
+        <article class="service-card">
+          <div class="mini-ui interview-ui"><span>Mock interview</span><b>Practise confidently</b><i>●</i></div>
+          <h3>Mock US interview</h3>
+          <p>Prepare clear answers for the questions most relevant to your profile.</p>
+          <strong>Personalised</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="transparency-section" id="service-transparency">
+      <div class="transparency-copy">
+        <p>SERVICE TRANSPARENCY</p>
+        <h2>You should know what you are paying for.</h2>
+        <span>Our professional fee is for application assistance, document review, DS-160 guidance and interview preparation. It is not a government charge and does not include a visa approval promise.</span>
+        <span>Fees, required documents and official rules may change. We explain the scope clearly before you proceed.</span>
+      </div>
+      <aside class="transparency-card">
+        <h3>No approval promise</h3>
+        <ul>
+          <li>Paying a consulting fee does not buy or guarantee a visa decision.</li>
+          <li>Official eligibility rules and government fees can change.</li>
+          <li>Applicants can use the official government channels without using our service.</li>
+        </ul>
+        <a href="#payment">View payment structure <span>→</span></a>
+      </aside>
+    </section>
+
+    <section class="interview-section" id="interview-preparation">
+      <div class="interview-header">
+        <p>WHY GOLDEN GATEWAY</p>
+        <h2>Professional Interview Preparation</h2>
+        <span>Your visa interview is one of the most important steps in your application process.</span>
+      </div>
+      <div class="interview-content">
+        <p>We provide interview preparation designed around your profile, travel purpose and likely embassy questions. Our mock interview sessions help applicants understand what to expect and how to answer questions confidently and honestly.</p>
+        <p>The goal is not to memorize answers. It is to ensure you are well prepared to communicate your genuine travel plans with clarity and confidence.</p>
+        <p>Interview preparation is included in the complete Golden Gateway process. A separate fee applies only when you want interview preparation by itself.</p>
+      </div>
+      <aside class="interview-fee" aria-label="Interview preparation fee">
+        <div>
+          <p>INTERVIEW PREPARATION FEE</p>
+          <strong>₹5,000 <small>only</small></strong>
+        </div>
+        <span>If you choose only interview preparation, the fee is ₹5,000. There is no separate interview preparation charge when you complete the full Golden Gateway process.</span>
+      </aside>
+      <div class="interview-cta">
+        <div>
+          <h3>Ready to start your US visa application?</h3>
+          <p>Speak with a Golden Gateway expert about your profile and next steps.</p>
+        </div>
+        <button class="primary-button" data-open-consult>Apply on WhatsApp <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="checklist-section" id="document-checklist">
+      <div class="checklist-header">
+        <p>RESOURCES</p>
+        <h2>DS-160 Document Checklist</h2>
+        <small>Last updated: December 2026</small>
+        <span>The DS-160 form covers personal, travel, family, employment and background information. Use this checklist to see what may be needed before you begin.</span>
+      </div>
+      <div class="checklist-layout">
+        <aside class="page-nav">
+          <b>ON THIS PAGE</b>
+          <a href="#personal-documents">1. Personal documents</a>
+          <a href="#travel-information">2. Travel information</a>
+          <a href="#us-contact">3. U.S. contact</a>
+          <a href="#family-information">4. Family information</a>
+          <a href="#employment">5. Employment</a>
+          <a href="#previous-employment">6. Previous employment</a>
+        </aside>
+        <div class="checklist-content">
+          <article id="personal-documents">
+            <h3>1. Personal Documents</h3>
+            <div class="checklist-grid">
+              <span>✓ Current passport</span>
+              <span>✓ Previous passport(s)</span>
+              <span>✓ National ID (Aadhaar)</span>
+              <span>✓ Passport-size digital photo</span>
+            </div>
+          </article>
+          <article id="travel-information">
+            <h3>2. Travel Information</h3>
+            <div class="checklist-grid">
+              <span>✓ Intended US travel dates</span>
+              <span>✓ Travel itinerary or accommodation details</span>
+              <span>✓ Details of any previous US visits</span>
+              <span>✓ Planned US address or hotel</span>
+            </div>
+          </article>
+          <article id="us-contact">
+            <h3>3. U.S. Contact</h3>
+            <div class="checklist-grid">
+              <span>✓ Relative or friend in the U.S.</span>
+              <span>✓ Contact name and address</span>
+              <span>✓ Phone number and email</span>
+              <span>✓ Relationship to the applicant</span>
+            </div>
+          </article>
+          <article id="family-information">
+            <h3>4. Family Information</h3>
+            <div class="checklist-grid">
+              <span>✓ Parents' full names</span>
+              <span>✓ Parents' dates and places of birth</span>
+              <span>✓ Spouse details, if applicable</span>
+              <span>✓ Children's details, if applicable</span>
+            </div>
+          </article>
+          <article id="employment">
+            <h3>5. Employment</h3>
+            <div class="checklist-grid">
+              <span>✓ Current employer name and address</span>
+              <span>✓ Job title and monthly income</span>
+              <span>✓ Employment start date</span>
+              <span>✓ Employer phone number</span>
+            </div>
+          </article>
+          <article id="previous-employment">
+            <h3>6. Previous Employment</h3>
+            <div class="checklist-grid">
+              <span>✓ Previous employer details</span>
+              <span>✓ Previous job title and dates</span>
+              <span>✓ Previous employer address</span>
+              <span>✓ Any additional employment history</span>
+            </div>
+          </article>
+        </div>
+      </div>
+      <p class="checklist-disclaimer">This checklist is general guidance only. The DS-160 and official US government instructions may require additional or different information for your case.</p>
+    </section>
+
+    <section class="refund-section" id="refund">
+      <div class="refund-header">
+        <p>POLICY</p>
+        <h2>Refund &amp; Cancellation Policy</h2>
+        <small>Last updated: December 2026</small>
+        <span>This policy explains how refunds and cancellations are handled for fees charged by Golden Gateway for US B1/B2 visa consultation services.</span>
+      </div>
+      <div class="refund-layout">
+        <aside class="page-nav">
+          <b>ON THIS PAGE</b>
+          <a href="#processing-fee">1. Processing fee</a>
+          <a href="#full-refund">2. When a full refund may apply</a>
+          <a href="#exclusions">3. Exclusions</a>
+          <a href="#professional-service-fee">4. Professional service fee</a>
+          <a href="#embassy-fee">5. U.S. embassy fee</a>
+        </aside>
+        <div class="refund-content">
+          <article id="processing-fee">
+            <h3>1. Processing Fee</h3>
+            <p>The processing fee covers case registration, preliminary document review and the initial stage of professional assistance. It is generally non-refundable once work has started.</p>
+          </article>
+          <article id="full-refund">
+            <h3>2. When a Full Refund May Apply</h3>
+            <p>A full refund may apply where Golden Gateway is unable to begin the agreed service because of an internal service failure and no work has been performed. Requests must be made in writing within three business days of payment.</p>
+          </article>
+          <article id="exclusions">
+            <h3>3. Exclusions</h3>
+            <p>Refunds are not available for change of mind after work begins, incorrect information supplied by the applicant, visa refusal, appointment cancellation by authorities, or any government/embassy charge.</p>
+          </article>
+          <article id="professional-service-fee">
+            <h3>4. Professional Service Fee</h3>
+            <p>The professional service fee is payable only after the agreed early appointment stage has been completed. It is non-refundable once the corresponding DS-160, documentation or interview preparation service has started.</p>
+          </article>
+          <article id="embassy-fee">
+            <h3>5. U.S. Embassy Fee</h3>
+            <p>Embassy and government fees are paid directly by the applicant and are governed by the official U.S. government scheduling service. Golden Gateway cannot refund these charges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="faq-intro">
+        <p>FAQ</p>
+        <h2>Frequently Asked Questions</h2>
+        <span>Straight answers before you begin your US B1/B2 visa application with Golden Gateway.</span>
+        <div class="faq-contact">
+          <h3>Still have questions?</h3>
+          <p>Our visa experts are here to help.</p>
+          <button class="whatsapp-button" data-open-consult>Chat with Golden Gateway <span>→</span></button>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Do you help with the DS-160 application?<span>+</span></summary>
+          <p>Yes. We explain the DS-160 sections, review the information you provide and help you prepare for submission. You remain responsible for every answer.</p>
+        </details>
+        <details>
+          <summary>Do you provide interview preparation?<span>+</span></summary>
+          <p>Yes. We provide mock interview practice based on your own profile and travel purpose, with an emphasis on clear, truthful answers.</p>
+        </details>
+        <details>
+          <summary>Can I apply if I have been refused before?<span>+</span></summary>
+          <p>You may still apply. Your previous refusal and circumstances should be reviewed carefully, and any new application must be accurate and complete.</p>
+        </details>
+        <details>
+          <summary>How long does the process take?<span>+</span></summary>
+          <p>Timing depends on document readiness, appointment availability and official processing schedules. We help you understand the current next steps.</p>
+        </details>
+        <details>
+          <summary>Can I contact Golden Gateway through WhatsApp?<span>+</span></summary>
+          <p>Yes. Use the green WhatsApp button on this page or submit the consultation form to start a conversation with our team.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="payment-section" id="payment">
+      <div class="section-title">
+        <p>USA B1/B2 VISA — PAYMENT STRUCTURE</p>
+        <h2>Golden Gateway payment structure</h2>
+        <span>A clear payment overview so you can understand the government fee, expert guidance fee and total amount before you proceed.</span>
+      </div>
+      <div class="payment-layout">
+        <div class="payment-process">
+          <p>PROCESS &amp; DOCUMENTS</p>
+          <h3>What Golden Gateway helps you with</h3>
+          <div class="payment-process-list">
+            <article><span>01</span><div><b>Profile review</b><p>We review your travel purpose and applicant details.</p></div></article>
+            <article><span>02</span><div><b>DS-160 guidance</b><p>Understand each section before submitting your form.</p></div></article>
+            <article><span>03</span><div><b>Document preparation</b><p>Prepare the documents relevant to your application.</p></div></article>
+            <article><span>04</span><div><b>Appointment guidance</b><p>Navigate the official scheduling process clearly.</p></div></article>
+            <article><span>05</span><div><b>Interview preparation</b><p>Practise clear, truthful answers for your case.</p></div></article>
+            <article><span>06</span><div><b>Final readiness</b><p>Review your documents and next steps before the appointment.</p></div></article>
+          </div>
+        </div>
+        <aside class="payment-summary" aria-label="Visa payment structure">
+          <div class="payment-tabs" role="tablist" aria-label="Visa type">
+            <button class="active" data-payment-type="tourist" role="tab" aria-selected="true">Tourist B1/B2 visa</button>
+            <button data-payment-type="business" role="tab" aria-selected="false">Business visa</button>
+          </div>
+          <div class="payment-card-body">
+            <div class="payment-summary-head">
+              <p>PAYMENT STRUCTURE</p>
+              <h3><span id="paymentNowAmount">₹23,130</span> <small>to be paid now</small></h3>
+              <span id="paymentVisaCopy">Tourist visa in 1-3 months · for holidays and visiting family or friends.</span>
+            </div>
+
+            <div class="embassy-paid">
+              <span>Have you paid the embassy appointment fee?</span>
+              <div class="embassy-toggle" role="group" aria-label="Embassy fee paid">
+                <button class="active" data-paid="no" aria-pressed="true">No</button>
+                <button data-paid="yes" aria-pressed="false">Yes</button>
+              </div>
+            </div>
+
+            <div class="fee-group">
+              <div class="fee-group-title">
+                <span>Pay now</span>
+                <strong id="paymentPayNowAmount">₹23,130</strong>
+              </div>
+              <div class="payment-breakdown">
+                <div id="processingFeeRow"><span>Processing fee</span><b id="processingFeeAmount">₹5,000</b></div>
+                <div id="embassyFeeRow"><span>U.S. embassy fee</span><b id="embassyFeeAmount">₹18,130</b></div>
+              </div>
+            </div>
+
+            <div class="fee-group fee-group-later">
+              <div class="fee-group-title">
+                <span>Pay later</span>
+                <strong id="paymentLaterAmount">₹20,000</strong>
+              </div>
+              <div class="payment-breakdown">
+                <div><span>Golden Gateway service fee after appointment</span><b id="paymentLaterFee">₹20,000</b></div>
+              </div>
+            </div>
+
+            <div class="payment-controls">
+              <label>
+                <span>How many travellers</span>
+                <div class="payment-stepper">
+                  <button id="paymentTravellerMinus" type="button" aria-label="Decrease travellers">−</button>
+                  <strong id="paymentTravellerCount">1</strong>
+                  <button id="paymentTravellerPlus" type="button" aria-label="Increase travellers">+</button>
+                </div>
+              </label>
+              <label>
+                <span>Interview city</span>
+                <select id="paymentCitySelect" aria-label="Select interview city">
+                  <option>Any city</option>
+                  <option>New Delhi</option>
+                  <option>Mumbai</option>
+                  <option>Chennai</option>
+                  <option>Hyderabad</option>
+                  <option>Kolkata</option>
+                </select>
+              </label>
+            </div>
+
+            <button class="primary-button payment-reserve" data-open-consult>Reserve the fastest appointment <span>→</span></button>
+            <p class="payment-reassurance">The embassy fee is paid directly by the applicant. Visa approval is controlled by U.S. authorities.</p>
+          </div>
+        </aside>
+      </div>
+      <div class="payment-important">
+        <b>Important</b>
+        <span>Processing fee is ₹5,000 per applicant.</span>
+        <span>Embassy fee is ₹18,130 per applicant and paid directly by the applicant.</span>
+        <span>Golden Gateway service fee is ₹20,000 after appointment confirmation.</span>
+        <span>Golden Gateway is not a government agency.</span>
+        <span>Visa approval is solely at the discretion of the U.S. Embassy/Consulate.</span>
+      </div>
+    </section>
+
+    <section class="dropbox-section" id="dropbox">
+      <div class="dropbox-copy">
+        <p>VISA RENEWAL · DROPBOX</p>
+        <h2>Had a U.S. visa? You may skip the interview.</h2>
+        <span>Some eligible applicants can renew through the Interview Waiver / Dropbox process. Eligibility depends on your prior visa, renewal timing and current official rules.</span>
+        <div class="dropbox-checks">
+          <b>✓ Check whether you qualify</b>
+          <b>✓ Understand the required documents</b>
+          <b>✓ Prepare for the renewal process</b>
+        </div>
+        <button class="primary-button" data-open-consult>Check Dropbox eligibility <span>→</span></button>
+      </div>
+      <div class="dropbox-card" aria-label="Dropbox eligibility information">
+        <div class="dropbox-card-top">
+          <span>VISA RENEWAL · DROPBOX</span>
+          <small>Eligibility review</small>
+        </div>
+        <div class="dropbox-stamp">
+          <span>INTERVIEW WAIVER</span>
+          <strong>DROPBOX</strong>
+          <small>Eligibility required</small>
+        </div>
+        <div class="dropbox-card-bottom">
+          <b>Do not assume you qualify.</b>
+          <p>Confirm current eligibility with the official U.S. visa scheduling system before you proceed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="success-section">
+      <div class="section-title">
+        <p>WHY GOLDEN GATEWAY</p>
+        <h2>Practical support, without the confusion</h2>
+      </div>
+      <div class="promise-card">
+        <div class="calendar"><span>PREPARE</span><strong>01</strong><small>Clear next steps</small></div>
+        <div class="promise-copy">
+          <h3>One team for your US visa preparation</h3>
+          <p>From the first profile discussion to interview readiness, your process stays organised and easy to follow.</p>
+          <div><span>Document checklist</span><span>Application guidance</span><span>Interview preparation</span></div>
+        </div>
+      </div>
+      <div class="metric-grid">
+        <div><strong>24/7</strong><span>Information access</span></div>
+        <div><strong>1:1</strong><span>Personal guidance</span></div>
+        <div><strong>100%</strong><span>Transparent scope</span></div>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <div class="section-title">
+        <p>EXPLORE THE UNITED STATES</p>
+        <h2>Discover where your journey could take you</h2>
+      </div>
+      <div class="gallery-grid">
+        <img src="assets/grand-canyon.png" alt="Grand Canyon">
+        <img src="assets/hollywood.png" alt="Hollywood sign">
+        <img src="assets/white-house.png" alt="The White House">
+        <img src="assets/times-square.png" alt="Times Square">
+        <img src="assets/golden-gate.png" alt="Golden Gate Bridge">
+        <img src="assets/arch.jpg" alt="Washington Arch">
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+      <div class="section-title">
+        <p>CLIENT STORIES</p>
+        <h2>Preparation that feels clear and human</h2>
+      </div>
+      <div class="review-grid">
+        <blockquote><span>★★★★★</span><p>“The document checklist and interview practice made the whole process much easier to understand.”</p><footer><b>Priya S.</b><small>Mumbai · B2 visitor visa preparation</small></footer></blockquote>
+        <blockquote><span>★★★★★</span><p>“Every step was explained clearly, and I knew exactly what to prepare before my appointment.”</p><footer><b>Rahul M.</b><small>Hyderabad · B1/B2 guidance</small></footer></blockquote>
+        <blockquote><span>★★★★★</span><p>“The mock interview helped me organise my answers without sounding rehearsed.”</p><footer><b>Ananya K.</b><small>New Delhi · Interview preparation</small></footer></blockquote>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div>
+        <p>READY TO START?</p>
+        <h2>Let’s prepare your next step.</h2>
+      </div>
+      <button class="primary-button" data-open-consult>Talk to a US visa expert <span>→</span></button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="assets/golden-gateway-logo.png" alt="Golden Gateway">
+      <p>Independent US visa application and interview preparation support.</p>
+    </div>
+    <div><b>Explore</b><a href="#cities">Interview city</a><a href="#process">Process</a><a href="#service-transparency">Service transparency</a><a href="#interview-preparation">Interview preparation</a><a href="#document-checklist">Document checklist</a><a href="#faq">FAQ</a><a href="#refund">Refund policy</a><a href="#payment">Payment structure</a></div>
+    <div><b>Important</b><span>We are not a government agency.</span><span>Visa decisions and appointment slots are controlled by US authorities.</span></div>
+    <p class="copyright">© <span id="year"></span> Golden Gateway. All rights reserved.</p>
+  </footer>
+
+  <div class="modal" id="consultModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+      <p class="eyebrow">CONSULTATION REQUEST</p>
+      <h2 id="modalTitle">Talk to a US visa expert</h2>
+      <p>Share your details and our team will help you understand the next steps.</p>
+      <form id="leadForm">
+        <label>Full name<input name="name" required placeholder="Your full name"></label>
+        <label>Phone number<input name="phone" required placeholder="+91 00000 00000"></label>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Visa category<select name="visa" required><option value="">Select visa category</option><option>B1/B2 Tourist &amp; Business</option><option>B1 Business</option><option>B2 Tourist</option><option>Not sure yet</option></select></label>
+        <a class="payment-link-button" id="openPaymentStructure" href="payment.html">Golden Gateway payment structure <span>→</span></a>
+        <button class="primary-button" type="submit">Send enquiry on WhatsApp <span>→</span></button>
+        <small>Do not submit passport numbers or sensitive documents through this form.</small>
+      </form>
+    </div>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/919782418689" target="_blank" rel="noopener" aria-label="Chat with Golden Gateway on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.87 3 3.04 8.82 3.04 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.21 29 29 23.18 29 16S23.21 3 16.04 3Zm0 23.75c-2.01 0-3.98-.54-5.69-1.56l-.41-.24-3.96 1.04 1.06-3.86-.27-.42A10.58 10.58 0 0 1 5.3 16c0-5.92 4.82-10.74 10.74-10.74S26.78 10.08 26.78 16 21.96 26.75 16.04 26.75Zm5.89-8.04c-.32-.16-1.9-.94-2.2-1.05-.29-.11-.51-.16-.72.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.61-1.91-1.8-2.23-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.62c-.21 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.69s1.16 3.12 1.32 3.34c.16.21 2.28 3.49 5.53 4.89.77.33 1.37.53 1.84.68.77.25 1.47.21 2.03.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"/></svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

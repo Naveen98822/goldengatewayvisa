@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Golden Gateway US visa payment structure, fees and payment stages.">
+  <title>Golden Gateway Payment Structure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Golden Gateway home">
+      <img src="assets/golden-gateway-logo.png" alt="Golden Gateway US Visa Expert">
+    </a>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html#cities">Interview city</a>
+      <a href="index.html#process">Process &amp; documents</a>
+      <a href="index.html#document-checklist">Document checklist</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#refund">Refund policy</a>
+      <a href="payment.html">Payment structure</a>
+      <a class="header-cta" href="https://wa.me/919782418689" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.87 3 3.04 8.82 3.04 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.21 29 29 23.18 29 16S23.21 3 16.04 3Zm0 23.75c-2.01 0-3.98-.54-5.69-1.56l-.41-.24-3.96 1.04 1.06-3.86-.27-.42A10.58 10.58 0 0 1 5.3 16c0-5.92 4.82-10.74 10.74-10.74S26.78 10.08 26.78 16 21.96 26.75 16.04 26.75Zm5.89-8.04c-.32-.16-1.9-.94-2.2-1.05-.29-.11-.51-.16-.72.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.61-1.91-1.8-2.23-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.62c-.21 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.69s1.16 3.12 1.32 3.34c.16.21 2.28 3.49 5.53 4.89.77.33 1.37.53 1.84.68.77.25 1.47.21 2.03.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="payment-section payment-page-section" id="payment">
+      <div class="section-title">
+        <p>USA B1/B2 VISA — PAYMENT STRUCTURE</p>
+        <h1>Golden Gateway payment structure</h1>
+        <span>A clear payment overview so you can understand the processing fee, embassy fee and service fee before you proceed.</span>
+      </div>
+      <div class="payment-layout">
+        <div class="payment-process">
+          <p>PROCESS &amp; DOCUMENTS</p>
+          <h2>What Golden Gateway helps you with</h2>
+          <div class="payment-process-list">
+            <article><span>01</span><div><b>Profile review</b><p>We review your travel purpose and applicant details.</p></div></article>
+            <article><span>02</span><div><b>DS-160 guidance</b><p>Understand each section before submitting your form.</p></div></article>
+            <article><span>03</span><div><b>Document preparation</b><p>Prepare the documents relevant to your application.</p></div></article>
+            <article><span>04</span><div><b>Appointment guidance</b><p>Navigate the official scheduling process clearly.</p></div></article>
+            <article><span>05</span><div><b>Interview preparation</b><p>Practise clear, truthful answers for your case.</p></div></article>
+            <article><span>06</span><div><b>Final readiness</b><p>Review your documents and next steps before the appointment.</p></div></article>
+          </div>
+        </div>
+
+        <aside class="payment-summary" aria-label="Visa payment structure">
+          <div class="payment-tabs" role="tablist" aria-label="Visa type">
+            <button class="active" data-payment-type="tourist" role="tab" aria-selected="true">Tourist B1/B2 visa</button>
+            <button data-payment-type="business" role="tab" aria-selected="false">Business visa</button>
+          </div>
+          <div class="payment-card-body">
+            <div class="payment-summary-head">
+              <p>PAYMENT STRUCTURE</p>
+              <h3><span id="paymentNowAmount">₹23,130</span> <small>to be paid now</small></h3>
+              <span id="paymentVisaCopy">Tourist visa in 1-3 months · for holidays and visiting family or friends.</span>
+            </div>
+
+            <div class="embassy-paid">
+              <span>Have you paid the embassy appointment fee?</span>
+              <div class="embassy-toggle" role="group" aria-label="Embassy fee paid">
+                <button class="active" data-paid="no" aria-pressed="true">No</button>
+                <button data-paid="yes" aria-pressed="false">Yes</button>
+              </div>
+            </div>
+
+            <div class="fee-group">
+              <div class="fee-group-title">
+                <span>Pay now</span>
+                <strong id="paymentPayNowAmount">₹23,130</strong>
+              </div>
+              <div class="payment-breakdown">
+                <div id="processingFeeRow"><span>Processing fee</span><b id="processingFeeAmount">₹5,000</b></div>
+                <div id="embassyFeeRow"><span>U.S. embassy fee</span><b id="embassyFeeAmount">₹18,130</b></div>
+              </div>
+            </div>
+
+            <div class="fee-group fee-group-later">
+              <div class="fee-group-title">
+                <span>Pay later</span>
+                <strong id="paymentLaterAmount">₹20,000</strong>
+              </div>
+              <div class="payment-breakdown">
+                <div><span>Golden Gateway service fee after appointment</span><b id="paymentLaterFee">₹20,000</b></div>
+              </div>
+            </div>
+
+            <div class="payment-controls">
+              <label>
+                <span>How many travellers</span>
+                <div class="payment-stepper">
+                  <button id="paymentTravellerMinus" type="button" aria-label="Decrease travellers">−</button>
+                  <strong id="paymentTravellerCount">1</strong>
+                  <button id="paymentTravellerPlus" type="button" aria-label="Increase travellers">+</button>
+                </div>
+              </label>
+              <label>
+                <span>Interview city</span>
+                <select id="paymentCitySelect" aria-label="Select interview city">
+                  <option>Any city</option>
+                  <option>New Delhi</option>
+                  <option>Mumbai</option>
+                  <option>Chennai</option>
+                  <option>Hyderabad</option>
+                  <option>Kolkata</option>
+                </select>
+              </label>
+            </div>
+
+            <a class="primary-button payment-reserve" id="paymentReserveLink" href="https://wa.me/919782418689" target="_blank" rel="noopener">Reserve the fastest appointment <span>→</span></a>
+            <p class="payment-reassurance">The embassy fee is paid directly by the applicant. Visa approval is controlled by U.S. authorities.</p>
+          </div>
+        </aside>
+      </div>
+      <div class="payment-important">
+        <b>Important</b>
+        <span>Processing fee is ₹5,000 per applicant.</span>
+        <span>Embassy fee is ₹18,130 per applicant and paid directly by the applicant.</span>
+        <span>Golden Gateway service fee is ₹20,000 after appointment confirmation.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="assets/golden-gateway-logo.png" alt="Golden Gateway">
+      <p>Independent US visa application and interview preparation support.</p>
+    </div>
+    <div><b>Explore</b><a href="index.html#cities">Interview city</a><a href="index.html#process">Process</a><a href="index.html#document-checklist">Document checklist</a><a href="index.html#faq">FAQ</a></div>
+    <div><b>Important</b><span>We are not a government agency.</span><span>Visa decisions and appointment slots are controlled by US authorities.</span></div>
+    <p class="copyright">© <span id="year"></span> Golden Gateway. All rights reserved.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919782418689" target="_blank" rel="noopener" aria-label="Chat with Golden Gateway on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.87 3 3.04 8.82 3.04 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.21 29 29 23.18 29 16S23.21 3 16.04 3Zm0 23.75c-2.01 0-3.98-.54-5.69-1.56l-.41-.24-3.96 1.04 1.06-3.86-.27-.42A10.58 10.58 0 0 1 5.3 16c0-5.92 4.82-10.74 10.74-10.74S26.78 10.08 26.78 16 21.96 26.75 16.04 26.75Zm5.89-8.04c-.32-.16-1.9-.94-2.2-1.05-.29-.11-.51-.16-.72.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.61-1.91-1.8-2.23-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.62c-.21 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.69s1.16 3.12 1.32 3.34c.16.21 2.28 3.49 5.53 4.89.77.33 1.37.53 1.84.68.77.25 1.47.21 2.03.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"/></svg>
+  </a>
+
+  <script src="payment-page.js"></script>
+</body>
+</html>
