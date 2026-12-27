@@ -53,7 +53,7 @@ function updatePayment() {
     `Pay now: ${formatIndianRupees(payNow)}`,
     `Service fee after appointment: ${formatIndianRupees(serviceFee)}`
   ].join("\n");
-  paymentReserveLink.href = `https://wa.me/919782418689?text=${encodeURIComponent(message)}`;
+  paymentReserveLink.href = `https://wa.me/919166854460?text=${encodeURIComponent(message)}`;
 }
 
 $("#paymentTravellerMinus").addEventListener("click", () => {

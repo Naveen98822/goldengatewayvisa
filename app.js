@@ -142,8 +142,7 @@ document.addEventListener("keydown", event => {
 });
 $("#startApplication").addEventListener("click", openModal);
 
-// Replace this placeholder with the business WhatsApp number in international format.
-const WHATSAPP_NUMBER = "919782418689";
+const WHATSAPP_NUMBER = "919166854460";
 $("#leadForm").addEventListener("submit", event => {
   event.preventDefault();
   const data = new FormData(event.currentTarget);
