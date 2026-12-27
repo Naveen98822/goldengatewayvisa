@@ -8,7 +8,7 @@ document.querySelectorAll("[data-email-share]").forEach(link => {
     event.preventDefault();
     const pageTitle = document.title;
     const pageUrl = window.location.href;
-    link.href = `mailto:?subject=${encodeURIComponent(pageTitle)}&body=${encodeURIComponent(`Take a look: ${pageUrl}`)}`;
+    link.href = `mailto:goldengetaway07@gmail.com?subject=${encodeURIComponent(pageTitle)}&body=${encodeURIComponent(`Take a look: ${pageUrl}`)}`;
     window.location.href = link.href;
   });
 });
