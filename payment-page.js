@@ -3,6 +3,16 @@ const $$ = selector => [...document.querySelectorAll(selector)];
 
 $("#year").textContent = new Date().getFullYear();
 
+document.querySelectorAll("[data-email-share]").forEach(link => {
+  link.addEventListener("click", event => {
+    event.preventDefault();
+    const pageTitle = document.title;
+    const pageUrl = window.location.href;
+    link.href = `mailto:?subject=${encodeURIComponent(pageTitle)}&body=${encodeURIComponent(`Take a look: ${pageUrl}`)}`;
+    window.location.href = link.href;
+  });
+});
+
 const menuToggle = $("#menuToggle");
 const mainNav = $("#mainNav");
 menuToggle.addEventListener("click", () => {
