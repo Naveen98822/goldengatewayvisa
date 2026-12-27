@@ -1073,6 +1073,27 @@ section { padding: 105px 7%; }
 .site-footer > div:not(.footer-brand) { display: flex; flex-direction: column; gap: 10px; }
 .site-footer b { color: #78e2c0; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 7px; }
 .site-footer a, .site-footer span { color: #9dacb3; font-size: 10px; }
+.footer-address,
+.footer-social {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: 280px;
+}
+.footer-address svg,
+.footer-social svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  color: #78e2c0;
+  fill: currentColor;
+}
+.footer-social svg {
+  fill: none;
+  margin-top: 0;
+}
+.footer-address span,
+.footer-social span { line-height: 1.7; }
 .copyright { grid-column: 1 / -1; margin: 20px 0 0; padding-top: 20px; border-top: 1px solid #ffffff16; color: #71828a; font-size: 9px; }
 
 .modal { position: fixed; inset: 0; z-index: 100; display: none; place-items: center; padding: 20px; }
